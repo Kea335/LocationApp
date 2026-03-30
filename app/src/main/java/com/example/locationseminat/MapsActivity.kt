@@ -28,11 +28,8 @@ class MapsActivity : AppCompatActivity(), OnMapReadyCallback {
 
     private lateinit var mMap: GoogleMap
     private lateinit var binding: ActivityMapsBinding
-
     private lateinit var  locationManager: LocationManager
     private lateinit var locationListener: LocationListener
-
-
     private lateinit var permissionLauncher: ActivityResultLauncher<String>
 
 
